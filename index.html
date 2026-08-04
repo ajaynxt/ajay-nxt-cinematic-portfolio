@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090705">
+  <meta name="description" content="AJAY NXT — cinematic web design, development and digital experiences by Ajay Saini.">
+  <title>AJAY NXT — Digital Experiences</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="boot" id="boot" aria-hidden="true"><span>AJAY NXT</span><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AJAY NXT home"><b>AN</b><span>AJAY NXT</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a><a href="#direction">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="motion-toggle" id="motion-toggle" type="button" aria-label="Pause background motion"><span></span> PAUSE MOTION</button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">MENU</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <a href="#home">01 Home</a><a href="#direction">02 About</a><a href="#work">03 Work</a><a href="#skills">04 Skills</a><a href="#process">05 Process</a><a href="#contact">06 Contact</a>
+  </nav>
+
+  <aside class="rail" aria-label="Section navigation">
+    <span id="current-number">01</span>
+    <div class="rail-line"><i id="rail-progress"></i></div>
+    <span>06</span>
+  </aside>
+
+  <main class="story" id="story">
+    <section class="slide active" id="home" data-index="1" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="metadata" poster="assets/posters/slide-01.webp">
+        <source src="assets/videos/slide-01.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-left"></div>
+      <div class="slide-content hero-copy">
+        <p class="kicker">AJAY SAINI · WEB DESIGNER & DEVELOPER</p>
+        <h1>Ideas need<br><em>direction.</em></h1>
+        <p class="lead">I turn business goals into cinematic, useful and fast digital experiences.</p>
+        <div class="actions"><a class="btn primary" href="#work">Explore live work ↗</a><a class="btn ghost" href="#contact">Start a project</a></div>
+      </div>
+      <div class="slide-label"><span>01</span><p>THE OPENING</p></div>
+      <a class="scroll-cue" href="#direction"><span>SCROLL TO FOLLOW THE JOURNEY</span><i></i></a>
+    </section>
+
+    <section class="slide" id="direction" data-index="2" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="none" poster="assets/posters/slide-02.webp">
+        <source src="assets/videos/slide-02.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-right"></div>
+      <div class="slide-content align-right">
+        <p class="kicker">02 · CREATIVE DIRECTION</p>
+        <h2>Strategy before<br><em>decoration.</em></h2>
+        <p class="lead">Clear structure, strong storytelling and thoughtful motion guide every project from the first idea to launch.</p>
+        <div class="micro-stats"><div><b>20+</b><span>Digital builds</span></div><div><b>01</b><span>Focused direction</span></div><div><b>100%</b><span>Mobile-first</span></div></div>
+      </div>
+      <div class="slide-label"><span>02</span><p>THE GUIDANCE</p></div>
+    </section>
+
+    <section class="slide work-slide" id="work" data-index="3" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="none" poster="assets/posters/slide-03.webp">
+        <source src="assets/videos/slide-03.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-full"></div>
+      <div class="work-shell">
+        <div class="work-heading">
+          <p class="kicker">03 · SELECTED WORK</p>
+          <h2>Real links.<br><em>No fake mockups.</em></h2>
+          <p>Open the live experiences directly. Website images are intentionally not used.</p>
+        </div>
+        <div class="project-links" aria-label="Selected website projects">
+          <a href="https://diamondrestaurants.com" target="_blank" rel="noopener"><span>01</span><b>Diamond Restaurants</b><em>Live client</em><i>↗</i></a>
+          <a href="https://ajaynxt.com" target="_blank" rel="noopener"><span>02</span><b>AJAY NXT Studio</b><em>Main portfolio</em><i>↗</i></a>
+          <a href="https://rajmahal.ajaynxt.com" target="_blank" rel="noopener"><span>03</span><b>Rajmahal</b><em>Luxury hospitality</em><i>↗</i></a>
+          <a href="https://wedding.ajaynxt.com" target="_blank" rel="noopener"><span>04</span><b>Wedding Experience</b><em>Event storytelling</em><i>↗</i></a>
+          <a href="https://academy.ajaynxt.com" target="_blank" rel="noopener"><span>05</span><b>Nexora Academy</b><em>Education platform</em><i>↗</i></a>
+          <a href="https://clinic.ajaynxt.com" target="_blank" rel="noopener"><span>06</span><b>Healthcare</b><em>Clinic experience</em><i>↗</i></a>
+        </div>
+        <button class="all-work-btn" id="open-projects" type="button">VIEW ALL WEBSITE LINKS <span>18</span></button>
+      </div>
+      <div class="slide-label"><span>03</span><p>THE WORK</p></div>
+    </section>
+
+    <section class="slide" id="skills" data-index="4" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="none" poster="assets/posters/slide-04.webp">
+        <source src="assets/videos/slide-04.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-left strong"></div>
+      <div class="slide-content skills-copy">
+        <p class="kicker">04 · CAPABILITIES</p>
+        <h2>Built for motion.<br><em>Grounded in purpose.</em></h2>
+        <div class="skill-grid">
+          <article><span>01</span><h3>Web Design</h3><p>Premium responsive layouts and conversion-focused sections.</p></article>
+          <article><span>02</span><h3>Development</h3><p>Fast, structured websites made for real devices.</p></article>
+          <article><span>03</span><h3>Motion & 3D</h3><p>Scroll stories, depth and interactions that support the message.</p></article>
+          <article><span>04</span><h3>Creative Assets</h3><p>Landing visuals, campaigns and practical brand content.</p></article>
+        </div>
+      </div>
+      <div class="slide-label"><span>04</span><p>THE POWER</p></div>
+    </section>
+
+    <section class="slide" id="process" data-index="5" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="none" poster="assets/posters/slide-05.webp">
+        <source src="assets/videos/slide-05.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-full dark"></div>
+      <div class="process-shell">
+        <div>
+          <p class="kicker">05 · PROCESS</p>
+          <h2>Every launch<br><em>needs a path.</em></h2>
+        </div>
+        <ol class="process-list">
+          <li><b>01</b><div><h3>Discover</h3><p>Goals, audience, business and content.</p></div></li>
+          <li><b>02</b><div><h3>Direct</h3><p>Structure, style and interaction plan.</p></div></li>
+          <li><b>03</b><div><h3>Build</h3><p>Responsive code, motion and testing.</p></div></li>
+          <li><b>04</b><div><h3>Launch</h3><p>Polish, deployment and handover.</p></div></li>
+        </ol>
+      </div>
+      <div class="slide-label"><span>05</span><p>THE PATH</p></div>
+    </section>
+
+    <section class="slide" id="contact" data-index="6" data-tone="light">
+      <video class="slide-video" muted playsinline loop preload="none" poster="assets/posters/slide-06.webp">
+        <source src="assets/videos/slide-06.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-full dark"></div>
+      <div class="contact-copy">
+        <p class="kicker">06 · THE NEXT MOVE</p>
+        <h2>Let’s build something<br><em>worth remembering.</em></h2>
+        <p>Open AJAY NXT to begin a project conversation and explore the complete studio.</p>
+        <a class="contact-orb" href="https://ajaynxt.com" target="_blank" rel="noopener"><span>START A<br>PROJECT</span><b>↗</b></a>
+      </div>
+      <div class="slide-label"><span>06</span><p>THE RESOLVE</p></div>
+      <footer><span>AJAY NXT</span><p>Web design · Development · Motion · Creative direction</p><a href="#home">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+
+  <div class="project-drawer" id="project-drawer" aria-hidden="true">
+    <button class="drawer-backdrop" id="drawer-backdrop" aria-label="Close all website links"></button>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head"><div><p class="kicker">AJAY NXT · LIVE EXPERIENCES</p><h2 id="drawer-title">All website links</h2></div><button id="close-projects" type="button" aria-label="Close">×</button></div>
+      <div class="drawer-links">
+        <a href="https://diamondrestaurants.com" target="_blank" rel="noopener"><span>01</span>Diamond Restaurants <i>↗</i></a>
+        <a href="https://ajaynxt.com" target="_blank" rel="noopener"><span>02</span>AJAY NXT Studio <i>↗</i></a>
+        <a href="https://rajmahal.ajaynxt.com" target="_blank" rel="noopener"><span>03</span>Rajmahal <i>↗</i></a>
+        <a href="https://wedding.ajaynxt.com" target="_blank" rel="noopener"><span>04</span>Wedding Experience <i>↗</i></a>
+        <a href="https://academy.ajaynxt.com" target="_blank" rel="noopener"><span>05</span>Nexora Academy <i>↗</i></a>
+        <a href="https://clinic.ajaynxt.com" target="_blank" rel="noopener"><span>06</span>Healthcare <i>↗</i></a>
+        <a href="https://estate.ajaynxt.com" target="_blank" rel="noopener"><span>07</span>Real Estate <i>↗</i></a>
+        <a href="https://restaurant.ajaynxt.com" target="_blank" rel="noopener"><span>08</span>Restaurant Concept <i>↗</i></a>
+        <a href="https://store.ajaynxt.com" target="_blank" rel="noopener"><span>09</span>E-commerce Store <i>↗</i></a>
+        <a href="https://interior.ajaynxt.com" target="_blank" rel="noopener"><span>10</span>Interior Studio <i>↗</i></a>
+        <a href="https://travel.ajaynxt.com" target="_blank" rel="noopener"><span>11</span>Travel Experience <i>↗</i></a>
+        <a href="https://salon.ajaynxt.com" target="_blank" rel="noopener"><span>12</span>Salon & Beauty <i>↗</i></a>
+        <a href="https://logistics.ajaynxt.com" target="_blank" rel="noopener"><span>13</span>Logistics <i>↗</i></a>
+        <a href="https://auto.ajaynxt.com" target="_blank" rel="noopener"><span>14</span>Automotive <i>↗</i></a>
+        <a href="https://legal.ajaynxt.com" target="_blank" rel="noopener"><span>15</span>Legal Services <i>↗</i></a>
+        <a href="https://fitness.ajaynxt.com" target="_blank" rel="noopener"><span>16</span>Fitness <i>↗</i></a>
+        <a href="https://diamond.ajaynxt.com" target="_blank" rel="noopener"><span>17</span>Diamond Demo <i>↗</i></a>
+        <a href="https://demos.ajaynxt.com" target="_blank" rel="noopener"><span>18</span>Complete Demo Hub <i>↗</i></a>
+      </div>
+      <p class="drawer-note">Website links are kept text-only. No project screenshots or profile photos are used.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
